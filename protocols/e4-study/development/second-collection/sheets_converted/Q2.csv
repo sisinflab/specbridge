@@ -1,0 +1,28 @@
+scenario,autore,frase
+A01,Q2,"On ML-1M compare EASE vs UserKNN with Recall@20, random 20% test split, and rank over the full item catalog (no sampling)."
+A02,Q2,"Compare ItemKNN with Pop on MovieLens 100k using the latest 20% of each user's interactions as test, and give me MAP@10 and nDCG@10."
+A03,Q2,"Run BPR by itself on MovieLens 100k, hold out a random 10% of the interactions as test set and report nDCG@10, 5 repetitions with different seeds, max time 30 min."
+A04,Q2,"On MovieLens 1M run ItemKNN and EASE with a random 10% test split, and evaluate HitRate@5 and HitRate@10 against 49 sampled negatives per user."
+A05,Q2,Compare UserKNN and EASE on ML-100k with leave-one-out (hold out the last interaction of each user) and evaluate with nDCG@10.
+A06,Q2,"Apply a 5-core filter to MovieLens 100k (only users and items with at least 5 interactions, repeated until it holds for all), then run EASE and BPR on a random 10% test split and report Precision@10 and Recall@10."
+A07,Q2,"Treat the MovieLens 100k ratings as implicit feedback (only whether the user interacted matters) and compare ItemKNN vs EASE, testing on the most recent 10% of each user's interactions, with nDCG@10."
+A08,Q2,"Compare Pop and EASE on MovieLens 100k with user cold start, i.e. 10% of the users are held out entirely for testing, metric nDCG@10."
+A09,Q2,"Can you evaluate ItemKNN and EASE on MovieLens 100k in an item cold-start setting, where 10% of the items are held out completely for testing, and report nDCG@10?"
+A10,Q2,"ItemKNN and EASE on MovieLens 100k: take a random 10% of the interactions for test and another random 10% for validation, and report MRR@10."
+A11,Q2,"On MovieLens 1M keep only users with at least 20 ratings, then compare UserKNN and ItemKNN with a random 25% test split and nDCG@20."
+A12,Q2,"I want EASE and ItemKNN on MovieLens 100k keeping only ratings of 4 stars or more, random 10% of interactions as test, metric nDCG@10."
+A13,Q2,"Compare LightGCN and EASE on MovieLens 100k, with a random 20% of interactions as test, and report nDCG@20."
+A14,Q2,"Benchmark HyperRec2 vs EASE on ML-100k, Recall@10, random 10% test split."
+A15,Q2,"Compare MambaRec with ItemKNN on ML-1M, per-user temporal split with the most recent 10% of each user's interactions as test, nDCG@10."
+A16,Q2,"Compare ItemKNN and EASE on MovieLens 1M, using a random 10% of the interactions as the test set."
+A17,Q2,"BPR vs Pop, Recall@10, holding out a random 10% of the interactions as test."
+A18,Q2,"compare EASE against a simple baseline on MovieLens 100k, nDCG@10, test set = random 10% of interactions"
+A19,Q2,Please evaluate ItemKNN and EASE on MovieLens 100k with nDCG@10.
+A20,Q2,"Compare ItemKNN, UserKNN and EASE on MovieLens 100k with a random 15% test split, full ranking over all items in the catalog (no sampling), nDCG@10 and Recall@10, max 20 minutes."
+A21,Q2,"Run BPR and EASE on MovieLens 1M with a random 10% test split, compute nDCG@10 against 100 sampled negative items per user, and do 3 runs with different seeds."
+A22,Q2,Just EASE on MovieLens 100k: test on the most recent 10% of each user's interactions and report Precision@5 and Recall@5.
+A23,Q2,"On ML-100k with ratings treated as implicit feedback, run ItemKNN and EASE on a random 10% test split and report nDCG@10 and RMSE."
+A24,Q2,"Run ItemKNN and the Random baseline (random recommendations) on ML-100k, random 10% test split, nDCG@10."
+L1,Q2,"Compare EASE, ItemKNN and BPR on MovieLens 1M after a 5-core filter, with a random 20% test split and 10% validation, nDCG@10 and Recall@10 ranked over all items."
+L2,Q2,"On ML-100k treat ratings as implicit, do leave-one-out holding out one random interaction per user, and compare LightGCN and Pop with HitRate@10 and nDCG@10 against 99 sampled negatives, 3 seeds."
+L3,Q2,"MovieLens 100k, only ratings >= 4, per-user temporal split with the last 20% of each user's interactions as test, UserKNN vs EASE, MAP@5 and MAP@20, finish within 15 minutes."

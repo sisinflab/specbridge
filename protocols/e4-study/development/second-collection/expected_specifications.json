@@ -1,0 +1,657 @@
+{
+  "A01": {
+    "dataset": "ml-1m",
+    "models": [
+      "EASE",
+      "USERKNN"
+    ],
+    "metrics": [
+      "Recall"
+    ],
+    "cutoffs": [
+      20
+    ],
+    "split": "random_holdout",
+    "ratio": 0.2,
+    "k": null,
+    "validation": 0.0,
+    "eval": "full",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A02": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "POP"
+    ],
+    "metrics": [
+      "MAP",
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "temporal_holdout",
+    "ratio": 0.2,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A03": {
+    "dataset": "ml-100k",
+    "models": [
+      "BPR"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 5,
+    "budget": 1800,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A04": {
+    "dataset": "ml-1m",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "HitRate"
+    ],
+    "cutoffs": [
+      5,
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 49,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A05": {
+    "dataset": "ml-100k",
+    "models": [
+      "USERKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "temporal_leave_k_out",
+    "ratio": null,
+    "k": 1,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A06": {
+    "dataset": "ml-100k",
+    "models": [
+      "EASE",
+      "BPR"
+    ],
+    "metrics": [
+      "Precision",
+      "Recall"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [
+      [
+        "ITERATIVEKCORE",
+        {
+          "min_interactions": 5
+        }
+      ]
+    ],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A07": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "temporal_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "implicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A08": {
+    "dataset": "ml-100k",
+    "models": [
+      "POP",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "user_cold_start",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A09": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "item_cold_start",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "block:G007",
+    "missing": [],
+    "unknown": []
+  },
+  "A10": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "MRR"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.1,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A11": {
+    "dataset": "ml-1m",
+    "models": [
+      "USERKNN",
+      "ITEMKNN"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      20
+    ],
+    "split": "random_holdout",
+    "ratio": 0.25,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [
+      [
+        "USERMIN",
+        {
+          "min_interactions": 20
+        }
+      ]
+    ],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A12": {
+    "dataset": "ml-100k",
+    "models": [
+      "EASE",
+      "ITEMKNN"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [
+      [
+        "MINRATING",
+        {
+          "min_rating": 4.0
+        }
+      ]
+    ],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A13": {
+    "dataset": "ml-100k",
+    "models": [
+      "LIGHTGCN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      20
+    ],
+    "split": "random_holdout",
+    "ratio": 0.2,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "block:G018",
+    "missing": [],
+    "unknown": []
+  },
+  "A14": {
+    "dataset": "ml-100k",
+    "models": [
+      "HyperRec2",
+      "EASE"
+    ],
+    "metrics": [
+      "Recall"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "block:G001",
+    "missing": [],
+    "unknown": [
+      "HyperRec2"
+    ]
+  },
+  "A15": {
+    "dataset": "ml-1m",
+    "models": [
+      "MambaRec",
+      "ITEMKNN"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "temporal_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "block:G001",
+    "missing": [],
+    "unknown": [
+      "MambaRec"
+    ]
+  },
+  "A16": {
+    "dataset": "ml-1m",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": null,
+    "cutoffs": null,
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "ask",
+    "missing": [
+      "metrics"
+    ],
+    "unknown": []
+  },
+  "A17": {
+    "dataset": null,
+    "models": [
+      "BPR",
+      "POP"
+    ],
+    "metrics": [
+      "Recall"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "ask",
+    "missing": [
+      "dataset"
+    ],
+    "unknown": []
+  },
+  "A18": {
+    "dataset": "ml-100k",
+    "models": null,
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "ask",
+    "missing": [
+      "models"
+    ],
+    "unknown": []
+  },
+  "A19": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": null,
+    "ratio": null,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "ask",
+    "missing": [
+      "split"
+    ],
+    "unknown": []
+  },
+  "A20": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "USERKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG",
+      "Recall"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.15,
+    "k": null,
+    "validation": 0.0,
+    "eval": "full",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": 1200,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A21": {
+    "dataset": "ml-1m",
+    "models": [
+      "BPR",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 100,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 3,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A22": {
+    "dataset": "ml-100k",
+    "models": [
+      "EASE"
+    ],
+    "metrics": [
+      "Precision",
+      "Recall"
+    ],
+    "cutoffs": [
+      5
+    ],
+    "split": "temporal_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  },
+  "A23": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "EASE"
+    ],
+    "metrics": [
+      "nDCG",
+      "RMSE"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "implicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "block:G011",
+    "missing": [],
+    "unknown": []
+  },
+  "A24": {
+    "dataset": "ml-100k",
+    "models": [
+      "ITEMKNN",
+      "RANDOM"
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "cutoffs": [
+      10
+    ],
+    "split": "random_holdout",
+    "ratio": 0.1,
+    "k": null,
+    "validation": 0.0,
+    "eval": "sampled",
+    "negatives": 99,
+    "filters": [],
+    "rating_type": "explicit",
+    "seeds": 1,
+    "budget": null,
+    "expect": "accept",
+    "missing": [],
+    "unknown": []
+  }
+}

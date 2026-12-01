@@ -1,0 +1,88 @@
+{
+  "n_specs": 2,
+  "all_identical": true,
+  "all_replayed": true,
+  "all_manifests_complete": true,
+  "records": [
+    {
+      "label": "e2-two-models",
+      "run1": "e2-two-models-run1",
+      "run2": "e2-two-models-run2",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "n_shared_metrics": 2,
+      "metrics": {
+        "EASE/nDCG@10": 0.45617541670799255,
+        "ITEMKNN/nDCG@10": 0.4637518525123596
+      },
+      "max_abs_delta_between_repeats": 0.0,
+      "identical_between_repeats": true,
+      "replay": {
+        "status": "identical",
+        "n_shared_metrics": 2,
+        "max_abs_delta": 0.0,
+        "deltas": {
+          "EASE/nDCG@10": 0.0,
+          "ITEMKNN/nDCG@10": 0.0
+        },
+        "replay_run": "e2-two-models-run1-replay",
+        "original": {
+          "EASE/nDCG@10": 0.45617541670799255,
+          "ITEMKNN/nDCG@10": 0.4637518525123596
+        },
+        "replay": {
+          "EASE/nDCG@10": 0.45617541670799255,
+          "ITEMKNN/nDCG@10": 0.4637518525123596
+        }
+      },
+      "manifest_complete": true,
+      "manifest_missing": [],
+      "wall_seconds": [
+        55.34,
+        55.41
+      ]
+    },
+    {
+      "label": "e2-popularity",
+      "run1": "e2-popularity-run1",
+      "run2": "e2-popularity-run2",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "n_shared_metrics": 2,
+      "metrics": {
+        "POP/Recall@10": 0.33592483401298523,
+        "POP/nDCG@10": 0.34163734316825867
+      },
+      "max_abs_delta_between_repeats": 0.0,
+      "identical_between_repeats": true,
+      "replay": {
+        "status": "identical",
+        "n_shared_metrics": 2,
+        "max_abs_delta": 0.0,
+        "deltas": {
+          "POP/Recall@10": 0.0,
+          "POP/nDCG@10": 0.0
+        },
+        "replay_run": "e2-popularity-run1-replay",
+        "original": {
+          "POP/Recall@10": 0.33592483401298523,
+          "POP/nDCG@10": 0.34163734316825867
+        },
+        "replay": {
+          "POP/Recall@10": 0.33592483401298523,
+          "POP/nDCG@10": 0.34163734316825867
+        }
+      },
+      "manifest_complete": true,
+      "manifest_missing": [],
+      "wall_seconds": [
+        32.08,
+        31.92
+      ]
+    }
+  ]
+}

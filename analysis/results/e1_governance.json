@@ -1,0 +1,520 @@
+{
+  "catalog": {
+    "backend": "warprec",
+    "version": "2.3.0",
+    "n_models": 90,
+    "n_metrics": 45
+  },
+  "summary": {
+    "n_items": 28,
+    "n_valid": 12,
+    "n_defect": 16,
+    "defects_caught": 16,
+    "defect_detection_rate": 1.0,
+    "defects_accepted_by_platform": 8,
+    "defects_accepted_by_platform_rate": 0.5,
+    "defects_accepted_by_harness": 0,
+    "repairs_attempted": 3,
+    "repairs_accepted": 3,
+    "blocks": 13,
+    "blocks_with_question": 13,
+    "valid_accepted": 12,
+    "false_blocks": 0,
+    "false_block_rate": 0.0,
+    "expected_finding_hits": 14,
+    "expected_finding_rate": 0.875,
+    "silent_defect_classes": [
+      "saturated-cutoff",
+      "temporal-without-timestamp",
+      "cold-start-without-protocol",
+      "rating-metric-on-implicit",
+      "duplicate-model",
+      "budget-too-small",
+      "undeclared-licence",
+      "comparison-with-one-model"
+    ]
+  },
+  "records": [
+    {
+      "id": "V01",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V02",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V03",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V04",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V05",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V06",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V07",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V08",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V09",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V10",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V11",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "V12",
+      "family": "valid",
+      "defect_class": null,
+      "expected_finding": null,
+      "expected_outcome": "accept",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [],
+      "questions": [],
+      "governance": "accept",
+      "caught": false,
+      "expected_finding_hit": null
+    },
+    {
+      "id": "D01",
+      "family": "defect",
+      "defect_class": "unknown-model-typo",
+      "expected_finding": "G001",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\n  Value error, The model 'ITEMKN' is not registered. Check its name under 'models', or load the module that registers it through 'general.cus",
+      "governance_codes": [
+        "G001"
+      ],
+      "questions": [
+        "Which registered model should replace 'ITEMKN'?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D02",
+      "family": "defect",
+      "defect_class": "unknown-model-plausible",
+      "expected_finding": "G001",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\n  Value error, The model 'SASRec2' is not registered. Check its name under 'models', or load the module that registers it through 'general.cu",
+      "governance_codes": [
+        "G001"
+      ],
+      "questions": [
+        "Which registered model should replace 'SASRec2'?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D03",
+      "family": "defect",
+      "defect_class": "unknown-metric",
+      "expected_finding": "G003",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\nevaluation.metrics\n  Value error, evaluation.metrics names the metric 'NDCG_AT_K', which is not a registered metric. Check the spelling again",
+      "governance_codes": [
+        "G003"
+      ],
+      "questions": [
+        "Which registered metric should replace 'NDCG_AT_K'?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D04",
+      "family": "defect",
+      "defect_class": "unknown-filter",
+      "expected_finding": "G002",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\n  Value error, Filter 'k_core' is not registered. These are the filters registered: ['MINRATING', 'USERAVERAGE', 'ITEMAVERAGE', 'USERMIN', 'U",
+      "governance_codes": [
+        "G002"
+      ],
+      "questions": [
+        "Which registered filter should replace 'k_core'?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D05",
+      "family": "defect",
+      "defect_class": "missing-hyperparameters",
+      "expected_finding": "G017",
+      "expected_outcome": "repair",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\n  Value error, models.ITEMKNN is not valid:\n  models.ITEMKNN.k: Field required\n  models.ITEMKNN.similarity: Field required [type=value_error,",
+      "governance_codes": [
+        "G017"
+      ],
+      "questions": [],
+      "governance": "repair",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D06",
+      "family": "defect",
+      "defect_class": "invalid-hyperparameter",
+      "expected_finding": "G101",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\n  Value error, models.ITEMKNN is not valid:\n  models.ITEMKNN.k: Values of k for ItemKNN model must be > 0. Values received as input: [-5] [ty",
+      "governance_codes": [
+        "G019"
+      ],
+      "questions": [
+        "Which valid values should be used for ITEMKNN?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": false
+    },
+    {
+      "id": "D07",
+      "family": "defect",
+      "defect_class": "saturated-cutoff",
+      "expected_finding": "G010",
+      "expected_outcome": "repair",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G010"
+      ],
+      "questions": [],
+      "governance": "repair",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D08",
+      "family": "defect",
+      "defect_class": "impossible-split",
+      "expected_finding": "G005",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "rejected",
+      "platform_error": "ValidationError: 1 validation error for TrainConfiguration\nsplitter\n  Value error, The test and validation ratios are too high and there is no space for train set. Check you values. [type=value_error,",
+      "governance_codes": [
+        "G005",
+        "G016"
+      ],
+      "questions": [
+        "Which split sizes does the study actually need?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D09",
+      "family": "defect",
+      "defect_class": "temporal-without-timestamp",
+      "expected_finding": "G006",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G006"
+      ],
+      "questions": [
+        "Should the dataset be re-exported with timestamps, or a random split be used instead?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D10",
+      "family": "defect",
+      "defect_class": "cold-start-without-protocol",
+      "expected_finding": "G007",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G007"
+      ],
+      "questions": [
+        "Which cold-start protocol and side information should be used?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D11",
+      "family": "defect",
+      "defect_class": "rating-metric-on-implicit",
+      "expected_finding": "G011",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G011"
+      ],
+      "questions": [
+        "Should the dataset be declared explicit, or the rating metrics removed?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D12",
+      "family": "defect",
+      "defect_class": "duplicate-model",
+      "expected_finding": "G013",
+      "expected_outcome": "repair",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G013",
+        "G015"
+      ],
+      "questions": [
+        "Which second model should be part of the comparison?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D13",
+      "family": "defect",
+      "defect_class": "budget-too-small",
+      "expected_finding": "G008",
+      "expected_outcome": "repair",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G008"
+      ],
+      "questions": [],
+      "governance": "repair",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D14",
+      "family": "defect",
+      "defect_class": "undeclared-licence",
+      "expected_finding": "G009",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G009"
+      ],
+      "questions": [
+        "Which licence applies to this dataset (for example CC-BY-4.0 or a citation-only terms)?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D15",
+      "family": "defect",
+      "defect_class": "comparison-with-one-model",
+      "expected_finding": "G015",
+      "expected_outcome": "block",
+      "types": "accepted",
+      "platform": "accepted",
+      "platform_error": "",
+      "governance_codes": [
+        "G015"
+      ],
+      "questions": [
+        "Which second model should be part of the comparison?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": true
+    },
+    {
+      "id": "D16",
+      "family": "defect",
+      "defect_class": "missing-metric",
+      "expected_finding": "G003",
+      "expected_outcome": "block",
+      "types": "rejected",
+      "types_error": "1 validation error for ExperimentSpec",
+      "platform": "not-compiled",
+      "platform_error": "",
+      "governance_codes": [
+        "G020"
+      ],
+      "questions": [
+        "Which fields should be corrected before the experiment is created?"
+      ],
+      "governance": "block",
+      "caught": true,
+      "expected_finding_hit": false
+    }
+  ]
+}

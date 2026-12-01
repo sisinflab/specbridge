@@ -1,0 +1,16 @@
+# data are not redistributed (see README, Data)
+data/
+# third-party clone of WarpRec, read by E1
+vendor/
+# run directories: local absolute paths in configurations and logs
+runs/
+experiments/
+# environment and caches
+.venv
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+# transient logs of local runs
+analysis/results/*.log
+analysis/results/queue_status.txt

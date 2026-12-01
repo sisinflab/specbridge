@@ -1,0 +1,28 @@
+scenario,autore,frase
+A01,Q5,Evaluate EASE and UserKNN on MovieLens 1M measuring Recall@20 with a 20% random test set and full-catalog ranking without sampling.
+A02,Q5,Evaluate ItemKNN and Pop on MovieLens 100k for MAP@10 and nDCG@10 using each user's most recent 20% of interactions as test data.
+A03,Q5,"Run an experiment on MovieLens 100k using only BPR, evaluating nDCG@10 on a random 10% test split across 5 runs with different seeds and a 30-minute time limit."
+A04,Q5,Evaluate ItemKNN and EASE on MovieLens 1M measuring HitRate@5 and HitRate@10 on a 10% random test split against 49 sampled negative items per user.
+A05,Q5,Compare UserKNN and EASE on MovieLens 100k using nDCG@10 with a leave-one-out split holding out each user's last interaction.
+A06,Q5,Run EASE and BPR on 5-core filtered MovieLens 100k data and measure Precision@10 and Recall@10 on a 10% random test split.
+A07,Q5,"Evaluate ItemKNN and EASE on MovieLens 100k treated as implicit feedback, measuring nDCG@10 on the most recent 10% of interactions for each user."
+A08,Q5,Test Pop and EASE on MovieLens 100k measuring nDCG@10 in a user cold-start scenario where 10% of users are completely held out.
+A09,Q5,Test ItemKNN and EASE on MovieLens 100k for nDCG@10 in an item cold-start setting by holding out 10% of all items completely.
+A10,Q5,Run ItemKNN and EASE on MovieLens 100k to measure MRR@10 using a 10% random test split and another 10% random validation split.
+A11,Q5,"Evaluate UserKNN and ItemKNN on MovieLens 1M keeping only users with at least 20 ratings, measuring nDCG@20 on a 25% random test split."
+A12,Q5,"Run EASE and ItemKNN on MovieLens 100k keeping only ratings of 4 stars and above, and evaluate nDCG@10 on a 10% random test split."
+A13,Q5,Evaluate LightGCN and EASE on MovieLens 100k for nDCG@20 using 20% of randomly selected interactions as test data.
+A14,Q5,Compare HyperRec2 and EASE on MovieLens 100k measuring Recall@10 with 10% of interactions randomly chosen as the test set.
+A15,Q5,Compare MambaRec and ItemKNN on MovieLens 1M using nDCG@10 on each user's most recent 10% of interactions.
+A16,Q5,Compare ItemKNN and EASE on MovieLens 1M using 10% of randomly selected interactions as test data.
+A17,Q5,Evaluate BPR and Pop measuring Recall@10 on a 10% random test split.
+A18,Q5,Run an experiment on MovieLens 100k comparing EASE with a simple baseline on a 10% random test set using nDCG@10.
+A19,Q5,Run an experiment comparing ItemKNN and EASE on MovieLens 100k using nDCG@10.
+A20,Q5,"Compare ItemKNN, UserKNN, and EASE on MovieLens 100k for nDCG@10 and Recall@10 using a 15% random test set, full-catalog ranking without sampling, and a 20-minute time limit."
+A21,Q5,"Evaluate BPR and EASE on MovieLens 1M using nDCG@10 on a 10% random test split over 3 runs with different seeds, ranking against 100 sampled negative items per user."
+A22,Q5,Run EASE alone on MovieLens 100k and measure Precision@5 and Recall@5 on the most recent 10% of each user's interactions.
+A23,Q5,"Compare ItemKNN and EASE on MovieLens 100k with ratings treated as implicit feedback, measuring nDCG@10 and RMSE on a 10% random test split."
+A24,Q5,Compare ItemKNN against the Random baseline on MovieLens 100k using nDCG@10 on a 10% random test split.
+L1,Q5,"Compare EASE, ItemKNN, and BPR on MovieLens 100k using nDCG@10 and Recall@20 on a 20% random test split with 10% random validation, full-catalog ranking, and 3 seeds."
+L2,Q5,"Evaluate LightGCN and EASE on MovieLens 1M with a 10-core filter and implicit feedback, measuring HitRate@10 on each user's most recent 20% of interactions within a 15-minute time limit."
+L3,Q5,"Run UserKNN and Pop on MovieLens 100k keeping only ratings of at least 3 stars and items with at least 10 interactions, evaluating MRR@5 on a leave-one-out split holding out each user's last interaction against 99 sampled negative items per user."

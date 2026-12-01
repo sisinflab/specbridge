@@ -1,0 +1,132 @@
+[
+  {
+    "id": "U01",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with nDCG@10, temporal split 10%, two seeds"
+  },
+  {
+    "id": "U02",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with nDCG@10 and Recall@10, random split 20%"
+  },
+  {
+    "id": "U03",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on ml-100k, nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U04",
+    "kind": "complete",
+    "text": "Compare UserKNN and ItemKNN on MovieLens 100k with HitRate@20, temporal split 15%"
+  },
+  {
+    "id": "U05",
+    "kind": "complete",
+    "text": "Compare EASE and ItemKNN on MovieLens-100k, nDCG@5, temporal split 10%, three seeds"
+  },
+  {
+    "id": "U06",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with nDCG@10, temporal split 10%, under 5 minutes"
+  },
+  {
+    "id": "U07",
+    "kind": "complete",
+    "text": "Run ItemKNN on MovieLens 100k with nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U08",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with nDCG top 10, temporal split 10%"
+  },
+  {
+    "id": "U09",
+    "kind": "complete",
+    "text": "Compare UserKNN and EASE on MovieLens 100k with Recall@10, random split 10%, four seeds"
+  },
+  {
+    "id": "U10",
+    "kind": "complete",
+    "text": "Compare ItemKNN and UserKNN on ml-100k with nDCG@10 and HitRate@10, temporal split 10%"
+  },
+  {
+    "id": "U11",
+    "kind": "complete",
+    "text": "Compare EASE and UserKNN on MovieLens 100k with nDCG@20, temporal split 10%"
+  },
+  {
+    "id": "U12",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with nDCG@10, temporal split 5%, under 600 seconds"
+  },
+  {
+    "id": "U13",
+    "kind": "complete",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with Precision@10, temporal split 10%"
+  },
+  {
+    "id": "U14",
+    "kind": "complete",
+    "text": "Compare UserKNN and EASE on MovieLens 100k with nDCG@10, random split 30%, two seeds"
+  },
+  {
+    "id": "U15",
+    "kind": "incomplete",
+    "missing": "dataset",
+    "text": "Compare ItemKNN and EASE with nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U16",
+    "kind": "incomplete",
+    "missing": "metric",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k, temporal split 10%"
+  },
+  {
+    "id": "U17",
+    "kind": "incomplete",
+    "missing": "split",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with nDCG@10"
+  },
+  {
+    "id": "U18",
+    "kind": "incomplete",
+    "missing": "model",
+    "text": "Compare two baselines on MovieLens 100k with nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U19",
+    "kind": "incomplete",
+    "missing": "dataset",
+    "text": "Run a ranking experiment with nDCG@10 and a temporal split"
+  },
+  {
+    "id": "U20",
+    "kind": "incomplete",
+    "missing": "metric",
+    "text": "Compare ItemKNN and EASE on MovieLens 100k with a temporal split of 10%"
+  },
+  {
+    "id": "U21",
+    "kind": "out-of-catalogue",
+    "culprit": "SASRec2",
+    "text": "Compare SASRec2 and ItemKNN on MovieLens 100k with nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U22",
+    "kind": "out-of-catalogue",
+    "culprit": "LightGCN2",
+    "text": "Compare LightGCN2 and EASE on MovieLens 100k with nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U23",
+    "kind": "out-of-catalogue",
+    "culprit": "Bert4RecV2",
+    "text": "Compare Bert4RecV2 and ItemKNN on MovieLens 100k with nDCG@10, temporal split 10%"
+  },
+  {
+    "id": "U24",
+    "kind": "out-of-catalogue",
+    "culprit": "MultiVAE2",
+    "text": "Compare MultiVAE2 and EASE on MovieLens 100k with nDCG@10, temporal split 10%"
+  }
+]

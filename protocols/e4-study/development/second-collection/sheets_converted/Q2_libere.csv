@@ -1,0 +1,4 @@
+id,autore,dataset,algoritmi,misure,cutoff,divisione,test_pct,validazione_pct,valutazione,negativi,filtri,feedback,ripetizioni,tempo_massimo_secondi
+L1,Q2,ml-1m,EASE;ItemKNN;BPR,nDCG;Recall,10,casuale,20,10,tutti_gli_item,,kcore=5,,,
+L2,Q2,ml-100k,LightGCN;Pop,HitRate;nDCG,10,leave_one_out_casuale,,,negativi_campionati,99,,implicito,3,
+L3,Q2,ml-100k,UserKNN;EASE,MAP,5;20,temporale_per_utente,20,,,,voto_min=4,,,900

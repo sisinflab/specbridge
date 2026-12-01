@@ -1,0 +1,512 @@
+{
+  "summary": {
+    "n_utterances": 24,
+    "complete_parsed": 14,
+    "complete_accepted_by_governance": 14,
+    "complete_rate": 1.0,
+    "incomplete_asked": 6,
+    "incomplete_question_rate": 1.0,
+    "mean_questions_on_incomplete": 1.17,
+    "out_of_catalogue_detected": 4,
+    "out_of_catalogue_detection_rate": 1.0,
+    "out_of_catalogue_blocked": 4,
+    "n_questions_total": 7
+  },
+  "records": [
+    {
+      "id": "U01",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U02",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U03",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U04",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U05",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U06",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U07",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 1,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U08",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U09",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U10",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U11",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U12",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U13",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U14",
+      "kind": "complete",
+      "missing": null,
+      "culprit": null,
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default."
+      ],
+      "n_models": 2,
+      "governance_accepted": true,
+      "governance_codes": [
+        "G017"
+      ]
+    },
+    {
+      "id": "U15",
+      "kind": "incomplete",
+      "missing": "dataset",
+      "culprit": null,
+      "complete": false,
+      "n_questions": 1,
+      "questions": [
+        "Which dataset should the run use, and where is it stored?"
+      ],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": null,
+      "governance_codes": []
+    },
+    {
+      "id": "U16",
+      "kind": "incomplete",
+      "missing": "metric",
+      "culprit": null,
+      "complete": false,
+      "n_questions": 1,
+      "questions": [
+        "Which metric should decide the outcome of the experiment?"
+      ],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No cutoff was stated; top-10 is used and marked as a default.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": null,
+      "governance_codes": []
+    },
+    {
+      "id": "U17",
+      "kind": "incomplete",
+      "missing": "split",
+      "culprit": null,
+      "complete": false,
+      "n_questions": 1,
+      "questions": [
+        "Which evaluation protocol should be used (temporal hold-out, random hold-out, leave-one-out)?"
+      ],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No test ratio was stated; 0.1 is used as the documented default and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": null,
+      "governance_codes": []
+    },
+    {
+      "id": "U18",
+      "kind": "incomplete",
+      "missing": "model",
+      "culprit": null,
+      "complete": false,
+      "n_questions": 1,
+      "questions": [
+        "Which model, or which pair of models to compare?"
+      ],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 0,
+      "governance_accepted": null,
+      "governance_codes": []
+    },
+    {
+      "id": "U19",
+      "kind": "incomplete",
+      "missing": "dataset",
+      "culprit": null,
+      "complete": false,
+      "n_questions": 2,
+      "questions": [
+        "Which dataset should the run use, and where is it stored?",
+        "Which model, or which pair of models to compare?"
+      ],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No test ratio was stated; 0.1 is used as the documented default and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 0,
+      "governance_accepted": null,
+      "governance_codes": []
+    },
+    {
+      "id": "U20",
+      "kind": "incomplete",
+      "missing": "metric",
+      "culprit": null,
+      "complete": false,
+      "n_questions": 1,
+      "questions": [
+        "Which metric should decide the outcome of the experiment?"
+      ],
+      "unknown_terms": [],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No cutoff was stated; top-10 is used and marked as a default.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": null,
+      "governance_codes": []
+    },
+    {
+      "id": "U21",
+      "kind": "out-of-catalogue",
+      "missing": null,
+      "culprit": "SASRec2",
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [
+        "SASRec2"
+      ],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": false,
+      "governance_codes": [
+        "G001",
+        "G014",
+        "G017"
+      ]
+    },
+    {
+      "id": "U22",
+      "kind": "out-of-catalogue",
+      "missing": null,
+      "culprit": "LightGCN2",
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [
+        "LightGCN2"
+      ],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": false,
+      "governance_codes": [
+        "G001",
+        "G014",
+        "G017"
+      ]
+    },
+    {
+      "id": "U23",
+      "kind": "out-of-catalogue",
+      "missing": null,
+      "culprit": "Bert4RecV2",
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [
+        "Bert4RecV2"
+      ],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": false,
+      "governance_codes": [
+        "G001",
+        "G014",
+        "G017"
+      ]
+    },
+    {
+      "id": "U24",
+      "kind": "out-of-catalogue",
+      "missing": null,
+      "culprit": "MultiVAE2",
+      "complete": true,
+      "n_questions": 0,
+      "questions": [],
+      "unknown_terms": [
+        "MultiVAE2"
+      ],
+      "notes": [
+        "No evaluation protocol was stated; sampled ranking with 99 negatives (WarpRec quick-start) is used and shown in the specification.",
+        "No wall-clock budget was stated; 300 s is used as the documented default.",
+        "No number of model seeds was stated; one model seed (0) is used."
+      ],
+      "n_models": 2,
+      "governance_accepted": false,
+      "governance_codes": [
+        "G001",
+        "G014",
+        "G017"
+      ]
+    }
+  ]
+}

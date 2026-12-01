@@ -1,0 +1,24 @@
+scenario,autore,frase
+B01,R3,"Could you evaluate UserKNN and Pop on MovieLens 100k for Precision and Recall in the top 5 results, using the latest 15% of each user's interactions for testing?"
+B02,R3,I'd like to test EASE alone on MovieLens 1M by randomly holding out 20% of interactions for testing and computing nDCG and HitRate at top 20 ranking all items in the catalog without any sampling.
+B03,R3,"Run BPR vs ItemKNN on ML-100k using a random 10% test split of all interactions to get MAP at 10, repeating 4 times with different seeds within a 1-hour timeout."
+B04,R3,"Run ItemKNN and EASE on ML-100k with a random 10% interaction test set, computing Recall at top 10 and top 50 against 199 sampled negative items for each user."
+B05,R3,Please evaluate UserKNN against EASE on ML-1M by measuring top-10 nDCG when holding out one random interaction per user as the test set.
+B06,R3,"Could you benchmark Pop, Random, and EASE on MovieLens 100k with 25% of interactions randomly picked for test and measure top-10 nDCG?"
+B07,R3,"Please test ItemKNN and BPR on MovieLens 100k with HitRate@10, setting aside each user's latest 10% of interactions for test and the 10% right before those for validation."
+B08,R3,"Take MovieLens 100k, drop any movies that have fewer than 10 ratings, and compare EASE vs UserKNN on nDCG@10 with 10% of interactions picked randomly for testing."
+B09,R3,"First apply 10-core filtering to ML-1M so every remaining user and item has at least 10 interactions, then evaluate ItemKNN and EASE on MRR@5 and MRR@10 using a random 10% interaction test split."
+B10,R3,"Using only ratings of at least 3 stars from ML-100k and treating them as implicit feedback, test ItemKNN and EASE on a random 10% interaction test split and measure nDCG@10."
+B11,R3,"Can you test Pop vs EASE on MovieLens 100k for Recall@20 in a user cold-start scenario holding out 20% of users entirely, evaluating over the full item catalog without sampling?"
+B12,R3,"Can you run just BPR on ML-100k with 15% of the interactions randomly held out for test, tracking top-10 nDCG across 3 runs with different seeds and stopping after 45 minutes max?"
+B13,R3,Test NeuMF against ItemKNN on ML-100k using top-10 nDCG on a random 10% split of interactions for testing.
+B14,R3,I want to compare DiffuRec2 and EASE on MovieLens 1M by measuring Recall on the top 20 items using 10% randomly selected interactions for test.
+B15,R3,"Compare EASE and ItemKNN on ML-100k with ratings treated as implicit feedback, using 10% of interactions chosen at random for test and computing top-10 nDCG alongside MAE."
+B16,R3,Could you compare ItemKNN and UserKNN on ML-1M using top-10 nDCG in an item cold-start setting where 15% of the movies are held out completely for testing?
+B17,R3,Please run an experiment with UserKNN and EASE on MovieLens 100k where the test set is the latest 10% of interactions for every user.
+B18,R3,Please compare ItemKNN and Pop using MAP@10 by randomly holding out 20% of the interactions for testing.
+B19,R3,Can you run BPR and EASE on MovieLens 1M and report nDCG on the top 10 recommendations?
+B20,R3,"Run an experiment on ML-100k comparing ItemKNN with a second algorithm on top-10 nDCG, holding out a random 10% of the interactions for testing."
+L1,R3,"Run EASE and BPR on MovieLens 100k after keeping only items with at least 15 interactions and ratings of 3 or above as implicit feedback, using random leave-one-out per user and measuring MAP and Precision at top 5 and top 20 over all items across 5 different seeds with a 15-minute time limit."
+L2,R3,"Compare ItemKNN, Pop, and Random on ML-1M keeping only users with at least 10 interactions, holding out 25% of items completely for item cold-start testing and computing HitRate@10 and Recall@10 against 499 sampled negative items per user, repeated twice with different seeds and a 40-minute limit."
+L3,R3,"Apply 10-core filtering to MovieLens 1M using explicit feedback, then compare UserKNN and EASE on nDCG@10 and nDCG@30 ranked over the full catalog with the most recent 15% of each user's interactions for testing and the preceding 15% for validation."

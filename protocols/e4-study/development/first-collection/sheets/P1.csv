@@ -1,0 +1,26 @@
+scenario,autore,frase
+S01,P1,"Compare ItemKNN and EASE on MovieLens 100k using nDCG@10. Use the most recent 5% of interactions as the test set, and keep the run under 600 seconds."
+S02,P1,"Can you run an experiment on ML-100k with Bert4RecV2 and ItemKNN? Evaluate with nDCG on the top 10 recommendations, taking the latest 10% of interactions for testing."
+S03,P1,Test SASRec2 against ItemKNN on MovieLens 100k. Hold out the newest 10% of interactions for the test split and report nDCG@10.
+S04,P1,Run ItemKNN on MovieLens 100k using the last 10% of interactions as test data and measure nDCG at 10.
+S05,P1,I want to evaluate ItemKNN and EASE on ML-100k with nDCG@10. Use the most recent 10% of interactions for testing and repeat the experiment 2 times with different seeds.
+S06,P1,Could you benchmark LightGCN2 and EASE on MovieLens 100k? Split off the most recent 10% of interactions as the test set and compute nDCG@10.
+S07,P1,"Compare ItemKNN and EASE on movielens 100k measuring Precision@10, with the most recent 10% of interactions as test data."
+S08,P1,"Run ItemKNN and EASE on MovieLens 100k, test on the latest 10% of interactions, and evaluate using nDCG on the top 10 items."
+S09,P1,Let's compare UserKNN and ItemKNN on ML-100k. Use HitRate on the top 20 results as the metric and take the most recent 15% of all interactions for the test set.
+S10,P1,"Evaluate EASE and UserKNN on MovieLens 100k with nDCG@20, using the newest 10% of interactions as test data."
+S11,P1,Run an experiment comparing ItemKNN and EASE on ml100k with a 5-minute time limit. Measure nDCG@10 using the most recent 10% of interactions as the test set.
+S12,P1,Compare UserKNN and EASE on MovieLens 100k using Recall@10. Randomly sample 10% of the interactions for testing and run it 4 times with different seeds.
+S13,P1,Test EASE and ItemKNN on ML-100k for 3 runs with different seeds. Use the last 10% of interactions as test data and report nDCG@5.
+S14,P1,"Run a recommendation experiment evaluated with nDCG@10, using the most recent interactions as the test set."
+S15,P1,Can you compare ItemKNN and EASE on MovieLens 100k? Hold out the most recent 10% of interactions for testing.
+S16,P1,"Benchmark MultiVAE2 against EASE on MovieLens 100k using nDCG@10, with the latest 10% of interactions as the test split."
+S17,P1,Evaluate ItemKNN and EASE on ML-100k using nDCG on the top 10 results.
+S18,P1,Set up an experiment on MovieLens 100k using the most recent 10% of interactions for testing and evaluate with nDCG@10.
+S19,P1,Compare ItemKNN and UserKNN on MovieLens 100k. Measure both nDCG@10 and HitRate@10 on the most recent 10% of interactions as the test set.
+S20,P1,"Run ItemKNN and EASE on ml-100k with a random 20% test split of the interactions, and report nDCG@10 and Recall@10."
+S21,P1,"Compare ItemKNN and EASE using nDCG@10, keeping the newest 10% of interactions as the test set."
+S22,P1,Evaluate UserKNN and EASE on MovieLens 100k using nDCG@10. Randomly pick 30% of interactions for testing and repeat twice with different seeds.
+L1,P1,"Compare BPR, LightGCN2, and EASE on MovieLens 1M using Recall@20 and nDCG@20, with a leave-one-out split based on the latest interaction per user."
+L2,P1,"Run SASRec2 and Bert4RecV2 on Amazon Beauty with a 15-minute time limit, evaluating HitRate@10 and MRR@10 on the most recent 10% of interactions."
+L3,P1,"Test ItemKNN, UserKNN, and MultiVAE2 on MovieLens 100k across 5 different seeds, holding out a random 15% of interactions for testing and reporting Precision@5, Recall@5, and nDCG@5."

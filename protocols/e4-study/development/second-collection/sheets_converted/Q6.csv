@@ -1,0 +1,28 @@
+scenario,autore,frase
+A01,Q6,"On MovieLens 1M, run EASE and UserKNN with a 20% random test set and compute Recall on the top 20 items by ranking the entire catalog without sampling."
+A02,Q6,"Compare ItemKNN and Pop on MovieLens 100k by measuring MAP and nDCG on the top 10 results, holding out the most recent 20% of interactions per user for testing."
+A03,Q6,"Please test BPR by itself on MovieLens 100k using a random 10% test split, reporting nDCG on the top 10 results over 5 different seeds with a max runtime of half an hour."
+A04,Q6,Run ItemKNN and EASE on MovieLens 1M with a 10% random test split and compute HitRate on the top 5 and top 10 results against 49 sampled negative items per user.
+A05,Q6,"Using leave-one-out evaluation where each user's final interaction is held out, test UserKNN and EASE on MovieLens 100k and measure nDCG on the top 10 results."
+A06,Q6,"Apply 5-core filtering to MovieLens 100k so all users and items have at least 5 interactions, then evaluate EASE and BPR on top-10 Precision and Recall using a 10% random test split."
+A07,Q6,"Treat MovieLens 100k ratings as implicit feedback where only interactions matter, and compare ItemKNN and EASE on top-10 nDCG using each user's latest 10% of interactions as the test set."
+A08,Q6,"Run a user cold-start experiment on MovieLens 100k holding out 10% of users entirely, comparing Pop and EASE on top-10 nDCG."
+A09,Q6,Evaluate ItemKNN and EASE on MovieLens 100k using nDCG on the top 10 recommendations in an item cold-start setup where 10% of the items are completely excluded from training.
+A10,Q6,"On MovieLens 100k, evaluate ItemKNN and EASE using MRR on the top 10 results with 10% random test data and a separate 10% random validation set."
+A11,Q6,"Filter MovieLens 1M to users with 20 or more ratings, then run UserKNN and ItemKNN on a 25% random test split and report nDCG on the top 20 items."
+A12,Q6,"Filter MovieLens 100k to keep only ratings of 4 stars or higher, then compare EASE and ItemKNN on nDCG for the top 10 results using a 10% random test split."
+A13,Q6,Compare LightGCN and EASE on MovieLens 100k using a 20% random test split and measure nDCG on the top 20 results.
+A14,Q6,Run HyperRec2 and EASE on MovieLens 100k and check Recall on the top 10 results with a 10% random test split.
+A15,Q6,"On MovieLens 1M, compare MambaRec and ItemKNN by measuring top-10 nDCG on the latest 10% of each user's interactions."
+A16,Q6,Can you run ItemKNN and EASE on MovieLens 1M with 10% of interactions randomly held out for testing?
+A17,Q6,Run BPR and Pop with 10% of interactions randomly chosen for testing and measure Recall on the top 10 results.
+A18,Q6,"Test EASE alongside a simple baseline on MovieLens 100k, evaluating top-10 nDCG on 10% randomly selected test interactions."
+A19,Q6,Please compare ItemKNN and EASE on MovieLens 100k using nDCG on the top 10 results.
+A20,Q6,"Evaluate ItemKNN, UserKNN, and EASE on MovieLens 100k with a 15% random test split and full-catalog ranking without sampling, measuring top-10 nDCG and Recall within a 20-minute limit."
+A21,Q6,"Run 3 seeds of BPR and EASE on MovieLens 1M with a 10% random test split, calculating top-10 nDCG against 100 sampled negative items per user."
+A22,Q6,"Test EASE alone on MovieLens 100k using each user's most recent 10% of interactions as test data, reporting Precision and Recall on the top 5 results."
+A23,Q6,"Using MovieLens 100k as implicit feedback with a 10% random test split, evaluate ItemKNN and EASE on both RMSE and top-10 nDCG."
+A24,Q6,Test ItemKNN and the Random baseline on MovieLens 100k with a 10% random test set and compute nDCG on the top 10 recommendations.
+L1,Q6,"Compare BPR and Pop on MovieLens 100k keeping ratings as explicit feedback, measuring MAP@5 and MAP@10 in a random leave-one-out split with 5 different seeds."
+L2,Q6,"Evaluate EASE and UserKNN on MovieLens 1M with at least 15 ratings per user and 10 per item, reporting Recall@20 on a 15% random test set with full-catalog ranking and a 10-minute timeout."
+L3,Q6,"Run ItemKNN and EASE on MovieLens 100k in an item cold-start setting holding out 15% of items, measuring nDCG@10 and Precision@10 against 50 sampled negative items per user."

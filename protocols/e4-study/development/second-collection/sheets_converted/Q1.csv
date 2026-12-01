@@ -1,0 +1,28 @@
+scenario,autore,frase
+A01,Q1,"Can you benchmark EASE against UserKNN on MovieLens 1M using Recall@20 on a random 20% test split, ranking over all items in the catalog without sampling?"
+A02,Q1,"Let's compare ItemKNN and Pop on MovieLens 100k using MAP@10 and nDCG@10, taking each user's most recent 20% of interactions as the test set."
+A03,Q1,"Run just BPR on MovieLens 100k with a random 10% test split, measuring nDCG@10 across 5 different seeds with a 30-minute time limit."
+A04,Q1,"Compare ItemKNN and EASE on MovieLens 1M using HitRate@5 and HitRate@10 on a random 10% test split, evaluating against 49 sampled negative items per user."
+A05,Q1,Test UserKNN vs EASE on MovieLens 100k with nDCG@10 using a leave-one-out split that holds out each user's last interaction.
+A06,Q1,"Apply 5-core filtering to MovieLens 100k, hold out 10% of interactions at random for testing, and compare EASE and BPR on Precision@10 and Recall@10."
+A07,Q1,"On MovieLens 100k, treat ratings as implicit feedback so only the presence of an interaction counts, hold out each user's most recent 10% of interactions for testing, and compare ItemKNN and EASE on nDCG@10."
+A08,Q1,Benchmark Pop and EASE on MovieLens 100k with nDCG@10 in a user cold-start split where 10% of users are completely held out for testing.
+A09,Q1,I want to evaluate ItemKNN and EASE on MovieLens 100k with nDCG@10 under an item cold-start split where 10% of the items are held out completely for testing.
+A10,Q1,"Evaluate ItemKNN and EASE on MovieLens 100k using MRR@10, with a random 10% validation split and another random 10% test split."
+A11,Q1,"Filter MovieLens 1M to keep only users with at least 20 ratings, split off 25% of interactions at random for testing, and compare UserKNN and ItemKNN on nDCG@20."
+A12,Q1,"Please run EASE and ItemKNN on MovieLens 100k keeping only ratings of 4 stars and above, holding out 10% of interactions at random for testing and measuring nDCG@10."
+A13,Q1,Run LightGCN and EASE on MovieLens 100k with a random 20% test split and evaluate them using nDCG@20.
+A14,Q1,Could you run HyperRec2 and EASE on MovieLens 100k and evaluate Recall@10 using a random 10% test split?
+A15,Q1,"Test MambaRec against ItemKNN on MovieLens 1M with nDCG@10, holding out each user's most recent 10% of interactions as the test set."
+A16,Q1,Compare ItemKNN and EASE on MovieLens 1M using a random 10% of interactions for testing.
+A17,Q1,Compare BPR and Pop on Recall@10 using a random 10% test split.
+A18,Q1,Compare EASE with a simple baseline on MovieLens 100k using nDCG@10 and a random 10% test split.
+A19,Q1,Compare ItemKNN and EASE on MovieLens 100k and measure nDCG@10.
+A20,Q1,"Compare ItemKNN, UserKNN, and EASE on MovieLens 100k using a random 15% test split, evaluating nDCG@10 and Recall@10 over the entire item catalog without sampling within a 20-minute time limit."
+A21,Q1,"Set up an experiment with BPR and EASE on MovieLens 1M over 3 runs with different seeds on a random 10% test split, computing nDCG@10 against 100 sampled negative items per user."
+A22,Q1,Run EASE by itself on MovieLens 100k and compute Precision@5 and Recall@5 using each user's most recent 10% of interactions for testing.
+A23,Q1,"Run ItemKNN and EASE on MovieLens 100k treating ratings as implicit feedback, using a random 10% test split, and report nDCG@10 and RMSE."
+A24,Q1,Evaluate ItemKNN against the Random baseline (random recommendations) on MovieLens 100k using nDCG@10 and a random 10% test split.
+L1,Q1,"Compare LightGCN, EASE, and MultiVAE on MovieLens 1M using implicit feedback and 10-core filtering, holding out each user's most recent 10% of interactions for testing and the preceding 10% for validation, and compute nDCG and Recall at 10 and 20 across the full catalog within a 45-minute limit."
+L2,Q1,"On MovieLens 100k, keep only ratings of 3 stars or higher and items with at least 10 interactions, then evaluate SASRec and BPR across 3 different seeds using a leave-one-out split on each user's last interaction, reporting HitRate@10 and MRR@10 against 99 sampled negative items per user."
+L3,Q1,"Benchmark SVD and UserKNN on MovieLens 100k treating ratings as explicit feedback with a random 20% test split, measuring RMSE and nDCG@10 across 5 different seeds with a 15-minute time limit."

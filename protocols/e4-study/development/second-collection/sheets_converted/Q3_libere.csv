@@ -1,0 +1,4 @@
+id,autore,dataset,algoritmi,misure,cutoff,divisione,test_pct,validazione_pct,valutazione,negativi,filtri,feedback,ripetizioni,tempo_massimo_secondi
+L1,Q3,ml-100k,ItemKNN;EASE,nDCG;Recall,10,casuale,20,,tutti_gli_item,,,implicito,,
+L2,Q3,ml-1m,BPR,Precision;Recall,10,leave_one_out_ultima,,,,,,,3,
+L3,Q3,ml-100k,UserKNN;EASE,RMSE,,casuale,20,10,,,,esplicito,,

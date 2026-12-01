@@ -1,0 +1,54 @@
+{
+  "id": "pilot-compare",
+  "question": "Compare ItemKNN and EASE on MovieLens 100k with nDCG@10, temporal split 10%, two seeds",
+  "dataset": {
+    "name": "ml-100k",
+    "path": "data/ml-100k/interactions.csv",
+    "rating_type": "explicit",
+    "license": "MovieLens-100K usage terms (research use, see dataset README)",
+    "has_timestamp": true
+  },
+  "split": {
+    "strategy": "temporal_holdout",
+    "ratio": 0.1,
+    "validation_ratio": 0.0
+  },
+  "filtering": [],
+  "models": [
+    {
+      "name": "ITEMKNN",
+      "params": {
+        "k": 100,
+        "similarity": "cosine"
+      }
+    },
+    {
+      "name": "EASE",
+      "params": {
+        "l2": 100.0,
+        "optimization": {
+          "num_workers": 0
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "top_k": [
+      10
+    ],
+    "metrics": [
+      "nDCG"
+    ],
+    "strategy": "sampled",
+    "num_negatives": 99
+  },
+  "seeds": [
+    0,
+    1
+  ],
+  "budget": {
+    "max_models": 2,
+    "max_wall_seconds": 300
+  },
+  "analysis": "comparison"
+}

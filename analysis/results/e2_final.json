@@ -1,0 +1,82 @@
+{
+  "code_digest": "3e8f9043060e1fc3f6f4b76fa8c015000e28801922cad5c142682077b48dc29c",
+  "authors_specs": {
+    "two-models": {
+      "repeats_identical": true,
+      "replay": "identical",
+      "max_abs_delta_vs_published": 0.0,
+      "metrics": {
+        "EASE/nDCG@10": 0.45617541670799255,
+        "ITEMKNN/nDCG@10": 0.4637518525123596
+      }
+    },
+    "popularity": {
+      "repeats_identical": true,
+      "replay": "identical",
+      "max_abs_delta_vs_published": 0.0,
+      "metrics": {
+        "POP/Recall@10": 0.33592483401298523,
+        "POP/nDCG@10": 0.34163734316825867
+      }
+    }
+  },
+  "deterministic_identical_under_seeds_0_1": true,
+  "bpr": {
+    "ok": true,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "per_seed_nDCG": {
+      "0": 0.43596982955932617,
+      "1": 0.4267977476119995,
+      "2": 0.4318355321884155
+    },
+    "summary": {
+      "BPR/Recall@10": {
+        "mean": 0.4490494728088379,
+        "sd": 0.011494412111486881,
+        "n_seeds": 3
+      },
+      "BPR/nDCG@10": {
+        "mean": 0.4315343697865804,
+        "sd": 0.0045934514154748855,
+        "n_seeds": 3
+      }
+    }
+  },
+  "bpr_replay": {
+    "status": "identical",
+    "n_shared_metrics": 6,
+    "max_abs_delta": 0.0,
+    "failed_checks": []
+  },
+  "altered_manifest": {
+    "status": "manifest-mismatch",
+    "failed": [
+      "dataset.sha256",
+      "seed 0: config file",
+      "metrics"
+    ]
+  },
+  "mixed": {
+    "ok": true,
+    "runs": [
+      [
+        0,
+        [
+          "ITEMKNN",
+          "BPR"
+        ]
+      ],
+      [
+        1,
+        [
+          "BPR"
+        ]
+      ]
+    ]
+  },
+  "code_digest_after": "3e8f9043060e1fc3f6f4b76fa8c015000e28801922cad5c142682077b48dc29c"
+}

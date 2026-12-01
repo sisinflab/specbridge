@@ -1,0 +1,373 @@
+{
+ "mapping": {
+  "S01": "U12",
+  "S02": "U23",
+  "S03": "U21",
+  "S04": "U07",
+  "S05": "U01",
+  "S06": "U22",
+  "S07": "U13",
+  "S08": "U03",
+  "S09": "U04",
+  "S10": "U11",
+  "S11": "U06",
+  "S12": "U09",
+  "S13": "U05",
+  "S14": "U19",
+  "S15": "U16",
+  "S16": "U24",
+  "S17": "U17",
+  "S18": "U18",
+  "S19": "U10",
+  "S20": "U02",
+  "S21": "U15",
+  "S22": "U14"
+ },
+ "gold": [
+  {
+   "source_id": "U01",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": 2,
+   "budget": null
+  },
+  {
+   "source_id": "U02",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG",
+    "Recall"
+   ],
+   "cutoff": 10,
+   "split": "random",
+   "test_pct": 20,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U03",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U04",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "UserKNN",
+    "ItemKNN"
+   ],
+   "metrics": [
+    "HitRate"
+   ],
+   "cutoff": 20,
+   "split": "temporal",
+   "test_pct": 15,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U05",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "EASE",
+    "ItemKNN"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 5,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": 3,
+   "budget": null
+  },
+  {
+   "source_id": "U06",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": "5 minuti"
+  },
+  {
+   "source_id": "U07",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U09",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "UserKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "Recall"
+   ],
+   "cutoff": 10,
+   "split": "random",
+   "test_pct": 10,
+   "seeds": 4,
+   "budget": null
+  },
+  {
+   "source_id": "U10",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "UserKNN"
+   ],
+   "metrics": [
+    "nDCG",
+    "HitRate"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U11",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "EASE",
+    "UserKNN"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 20,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U12",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 5,
+   "seeds": null,
+   "budget": "600 secondi"
+  },
+  {
+   "source_id": "U13",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "Precision"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U14",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "UserKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "random",
+   "test_pct": 30,
+   "seeds": 2,
+   "budget": null
+  },
+  {
+   "source_id": "U15",
+   "dataset": null,
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U16",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": null,
+   "cutoff": null,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U17",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "ItemKNN",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": null,
+   "test_pct": null,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U18",
+   "dataset": "MovieLens 100k",
+   "models": null,
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U19",
+   "dataset": null,
+   "models": null,
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": null,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U21",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "SASRec2",
+    "ItemKNN"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U22",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "LightGCN2",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U23",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "Bert4RecV2",
+    "ItemKNN"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  },
+  {
+   "source_id": "U24",
+   "dataset": "MovieLens 100k",
+   "models": [
+    "MultiVAE2",
+    "EASE"
+   ],
+   "metrics": [
+    "nDCG"
+   ],
+   "cutoff": 10,
+   "split": "temporal",
+   "test_pct": 10,
+   "seeds": null,
+   "budget": null
+  }
+ ]
+}

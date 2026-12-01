@@ -1,0 +1,26 @@
+scenario,autore,frase
+S01,P1,"Using MovieLens 100K, compare ItemKNN and EASE with nDCG@10. Hold out the most recent 5% of interactions for testing, and set a maximum runtime of 600 seconds."
+S02,P1,"On MovieLens 100K, compare Bert4RecV2 and ItemKNN using nDCG@10, with the most recent 10% of interactions held out for testing."
+S03,P1,Run SASRec2 and ItemKNN on MovieLens 100K and compare their nDCG@10 scores using the most recent 10% of interactions as the test set.
+S04,P1,"Evaluate ItemKNN on MovieLens 100K with nDCG@10, using the most recent 10% of interactions for testing."
+S05,P1,"Using MovieLens 100K, compare ItemKNN and EASE with nDCG@10 and a test set made from the most recent 10% of interactions. Repeat the experiment twice with different seeds."
+S06,P1,"Compare LightGCN2 and EASE on MovieLens 100K using nDCG@10, with the most recent 10% of interactions reserved for testing."
+S07,P1,"On MovieLens 100K, compare ItemKNN and EASE using Precision@10, evaluating them on the most recent 10% of interactions."
+S08,P1,"Please run ItemKNN and EASE on MovieLens 100K and report nDCG@10, using the latest 10% of interactions as the test data."
+S09,P1,"Using MovieLens 100K, compare UserKNN with ItemKNN in terms of HitRate@20. Use the most recent 15% of interactions as the test set."
+S10,P1,Run EASE and UserKNN on MovieLens 100K and evaluate nDCG@20 on a test set containing the most recent 10% of interactions.
+S11,P1,Compare ItemKNN and EASE on MovieLens 100K using nDCG@10 and the most recent 10% of interactions for testing. Limit the experiment to 5 minutes.
+S12,P1,"On MovieLens 100K, compare UserKNN and EASE using Recall@10. Select 10% of the interactions at random for testing and repeat the experiment four times with different seeds."
+S13,P1,"Evaluate EASE and ItemKNN on MovieLens 100K with nDCG@5, holding out the most recent 10% of interactions. Run the experiment three times with different seeds."
+S14,P1,"Evaluate the recommendations using nDCG@10, with the most recent interactions used for testing."
+S15,P1,"Using MovieLens 100K, compare ItemKNN and EASE, holding out the most recent 10% of interactions for testing."
+S16,P1,"Compare MultiVAE2 and EASE on MovieLens 100K using nDCG@10, with the most recent 10% of interactions as the test set."
+S17,P1,"On MovieLens 100K, compare ItemKNN and EASE using nDCG@10."
+S18,P1,"Using MovieLens 100K, run a recommendation experiment and evaluate nDCG@10 on the most recent 10% of interactions."
+S19,P1,"Compare ItemKNN and UserKNN on MovieLens 100K using both nDCG@10 and HitRate@10, with the most recent 10% of interactions held out for testing."
+S20,P1,"On MovieLens 100K, compare ItemKNN and EASE using nDCG@10 and Recall@10. Randomly select 20% of the interactions for the test set."
+S21,P1,"Compare ItemKNN and EASE using nDCG@10, with the most recent 10% of interactions reserved for testing."
+S22,P1,"Using MovieLens 100K, compare UserKNN and EASE with nDCG@10. Randomly select 30% of the interactions for testing and repeat the experiment twice with different seeds."
+L1,P1,"On MovieLens 1M, compare BPR and LightGCN using Recall@20 and nDCG@20, with the most recent 20% of interactions reserved for testing. Repeat the run three times with different seeds."
+L2,P1,"Using Last.fm 1K, compare UserKNN and ItemKNN with Precision@10 and HitRate@10, using a random 15% of interactions as the test set."
+L3,P1,"On MovieLens 100K, evaluate EASE and BPR with Recall@10 on the most recent 20% of interactions, and set a maximum runtime of 10 minutes."
