@@ -1,0 +1,23 @@
+{
+  "n_items": 28,
+  "n_valid": 12,
+  "n_defect": 16,
+  "defect_classes": [
+    "budget-too-small",
+    "cold-start-without-protocol",
+    "comparison-with-one-model",
+    "duplicate-model",
+    "impossible-split",
+    "invalid-hyperparameter",
+    "missing-hyperparameters",
+    "missing-metric",
+    "rating-metric-on-implicit",
+    "saturated-cutoff",
+    "temporal-without-timestamp",
+    "undeclared-licence",
+    "unknown-filter",
+    "unknown-metric",
+    "unknown-model-plausible",
+    "unknown-model-typo"
+  ]
+}

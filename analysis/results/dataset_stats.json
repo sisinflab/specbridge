@@ -1,0 +1,62 @@
+{
+  "ml-100k": {
+    "interactions": 100000,
+    "users": 943,
+    "items": 1682,
+    "density_pct": 6.305,
+    "per_user_min_median_max": [
+      20,
+      65.0,
+      737
+    ],
+    "items_with_lt5_interactions_pct": 19.8,
+    "top1pct_items_share_of_interactions_pct": 7.3,
+    "has_timestamp": true,
+    "time_span": [
+      "1997-09-20",
+      "1998-04-22"
+    ],
+    "ratio0.1_mean_test_pos_per_user": 11.07,
+    "ratio0.1_full_vs_sampled_candidates": 14.4,
+    "sha256": "ff8ecf3b8082"
+  },
+  "ml-1m": {
+    "interactions": 1000209,
+    "users": 6040,
+    "items": 3706,
+    "density_pct": 4.468,
+    "per_user_min_median_max": [
+      20,
+      96.0,
+      2314
+    ],
+    "items_with_lt5_interactions_pct": 7.8,
+    "top1pct_items_share_of_interactions_pct": 8.7,
+    "has_timestamp": true,
+    "time_span": [
+      "2000-04-25",
+      "2003-02-28"
+    ],
+    "ratio0.1_mean_test_pos_per_user": 17.01,
+    "ratio0.1_full_vs_sampled_candidates": 30.7,
+    "sha256": "811754e8ae06"
+  },
+  "lastfm-hetrec2011": {
+    "interactions": 92834,
+    "users": 1892,
+    "items": 17632,
+    "density_pct": 0.278,
+    "per_user_min_median_max": [
+      1,
+      50.0,
+      50
+    ],
+    "items_with_lt5_interactions_pct": 84.0,
+    "top1pct_items_share_of_interactions_pct": 31.6,
+    "has_timestamp": false,
+    "ratio0.1_mean_test_pos_per_user": 4.94,
+    "ratio0.1_full_vs_sampled_candidates": 169.2,
+    "sha256": "d1ac9e8fa4e2",
+    "file_order": "sorted by user, then artistID"
+  }
+}

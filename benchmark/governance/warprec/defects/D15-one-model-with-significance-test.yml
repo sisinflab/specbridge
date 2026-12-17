@@ -1,0 +1,37 @@
+reader:
+  loading_strategy: dataset
+  data_type: transaction
+  reading_method: local
+  local_path: data/ml-100k/ratings.tsv
+  rating_type: implicit
+splitter:
+  test_splitting:
+    strategy: temporal_holdout
+    ratio: 0.2
+models:
+  EASE:
+    l2: 100.0
+writer:
+  dataset_name: ml-100k
+  writing_method: local
+  local_experiment_path: ../runs/12-evaluation/experiment
+evaluation:
+  top_k:
+  - 10
+  - 20
+  metrics:
+  - nDCG
+  - Recall
+  - HitRate
+  - ItemCoverage
+  validation_metric: nDCG@10
+  full_evaluation_on_report: false
+  save_per_user: true
+  stat_significance:
+    wilcoxon_test: true
+    paired_t_test: true
+    corrections:
+      bonferroni: true
+      holm_bonferroni: true
+      fdr: true
+      alpha: 0.05

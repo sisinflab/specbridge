@@ -1,0 +1,1228 @@
+{
+  "summary": {
+    "native_defects_rejected": 7,
+    "native_defects_run": 7,
+    "native_not_applicable": 2,
+    "harness_defects_blocked_or_repaired": 16,
+    "harness_lastfm_defects_blocked": 2,
+    "valid_corpus": "12/12",
+    "documentation_configs": {
+      "complete_ml100k": 52,
+      "accepted_by_warprec": 41,
+      "expressible": 12,
+      "accepted_by_harness": 12,
+      "compile": 12,
+      "equivalent_after_parsing": 12
+    }
+  },
+  "table": [
+    {
+      "defect": "D01",
+      "class": "unknown-model-typo",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G001"
+      ]
+    },
+    {
+      "defect": "D02",
+      "class": "unknown-model-plausible",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G001"
+      ]
+    },
+    {
+      "defect": "D03",
+      "class": "unknown-metric",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G003"
+      ]
+    },
+    {
+      "defect": "D04",
+      "class": "unknown-filter",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G002"
+      ]
+    },
+    {
+      "defect": "D05",
+      "class": "missing-hyperparameters",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "repair",
+      "harness_codes": [
+        "G017"
+      ]
+    },
+    {
+      "defect": "D06",
+      "class": "invalid-hyperparameter",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G019"
+      ]
+    },
+    {
+      "defect": "D07",
+      "class": "saturated-cutoff",
+      "native_ml100k": [
+        "runs"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ],
+      "harness": "repair",
+      "harness_codes": [
+        "G010"
+      ]
+    },
+    {
+      "defect": "D08",
+      "class": "impossible-split",
+      "native_ml100k": [
+        "rejected"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G005",
+        "G016"
+      ]
+    },
+    {
+      "defect": "D09",
+      "class": "temporal-without-timestamp",
+      "native_ml100k": [
+        "runs"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 20 transactions."
+      ],
+      "harness": "block",
+      "harness_codes": [
+        "G006"
+      ]
+    },
+    {
+      "defect": "D10",
+      "class": "cold-start-without-protocol",
+      "native_ml100k": [
+        "runs"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Cold-start protocol: kept 168 'item_id' values that the split held out of training entirely. They carry no interaction, so only a model that scores from attributes can reach them."
+      ],
+      "harness": "block",
+      "harness_codes": [
+        "G007"
+      ]
+    },
+    {
+      "defect": "D11",
+      "class": "rating-metric-on-implicit",
+      "native_ml100k": [
+        "runs"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ],
+      "harness": "block",
+      "harness_codes": [
+        "G011"
+      ]
+    },
+    {
+      "defect": "D12",
+      "class": "duplicate-model",
+      "native_ml100k": [
+        "runs"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ],
+      "harness": "block",
+      "harness_codes": [
+        "G013",
+        "G015"
+      ]
+    },
+    {
+      "defect": "D13",
+      "class": "budget-too-small",
+      "native_ml100k": [
+        "not applicable: WarpRec has no budget field"
+      ],
+      "native_notices": [],
+      "harness": "repair",
+      "harness_codes": [
+        "G008"
+      ]
+    },
+    {
+      "defect": "D14",
+      "class": "undeclared-licence",
+      "native_ml100k": [
+        "not applicable: WarpRec has no licence field"
+      ],
+      "native_notices": [],
+      "harness": "block",
+      "harness_codes": [
+        "G009"
+      ]
+    },
+    {
+      "defect": "D15",
+      "class": "comparison-with-one-model",
+      "native_ml100k": [
+        "runs"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Statistical significance tests require at least two evaluated models. Skipping statistical significance computation.",
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 86 transactions."
+      ],
+      "harness": "block",
+      "harness_codes": [
+        "G015"
+      ]
+    },
+    {
+      "defect": "D16",
+      "class": "missing-metric",
+      "native_ml100k": [
+        "runs, no metric"
+      ],
+      "native_notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ],
+      "harness": "block",
+      "harness_codes": [
+        "G020"
+      ]
+    },
+    {
+      "defect": "D09-LFM",
+      "class": "temporal split, file without timestamps",
+      "native_lastfm": [
+        "runs",
+        "runs"
+      ],
+      "harness": {
+        "accepted": false,
+        "blocked_by": [
+          "G006"
+        ],
+        "findings": [
+          "G006:block"
+        ]
+      }
+    },
+    {
+      "defect": "D11-LFM",
+      "class": "RMSE on implicit feedback",
+      "native_lastfm": [
+        "runs"
+      ],
+      "harness": {
+        "accepted": false,
+        "blocked_by": [
+          "G011"
+        ],
+        "findings": [
+          "G011:block"
+        ]
+      }
+    }
+  ],
+  "native_runs": {
+    "base-quick_start": {
+      "name": "base-quick_start",
+      "exit_code": 0,
+      "wall_seconds": 50.4,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.9734888672828674,
+        "ItemKNN/Precision@10": 0.3733828067779541,
+        "ItemKNN/Recall@10": 0.47900572419166565,
+        "ItemKNN/nDCG@10": 0.4637518525123596,
+        "ItemKNN/HitRate@20": 0.9978790879249573,
+        "ItemKNN/Precision@20": 0.2988334894180298,
+        "ItemKNN/Recall@20": 0.6858885288238525,
+        "ItemKNN/nDCG@20": 0.5389856100082397,
+        "ItemKNN/HitRate@50": 1.0,
+        "ItemKNN/Precision@50": 0.1817179024219513,
+        "ItemKNN/Recall@50": 0.8903617858886719,
+        "ItemKNN/nDCG@50": 0.6083621382713318
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ]
+    },
+    "D01-model-typo": {
+      "name": "D01-model-typo",
+      "exit_code": 1,
+      "wall_seconds": 4.1,
+      "metrics": {},
+      "notices": []
+    },
+    "D02-model-plausible": {
+      "name": "D02-model-plausible",
+      "exit_code": 1,
+      "wall_seconds": 3.9,
+      "metrics": {},
+      "notices": []
+    },
+    "D03-unknown-metric": {
+      "name": "D03-unknown-metric",
+      "exit_code": 1,
+      "wall_seconds": 4.0,
+      "metrics": {},
+      "notices": []
+    },
+    "D04-unknown-filter": {
+      "name": "D04-unknown-filter",
+      "exit_code": 1,
+      "wall_seconds": 4.7,
+      "metrics": {},
+      "notices": []
+    },
+    "D05-missing-hyperparameters": {
+      "name": "D05-missing-hyperparameters",
+      "exit_code": 1,
+      "wall_seconds": 4.4,
+      "metrics": {},
+      "notices": []
+    },
+    "D06-invalid-hyperparameter": {
+      "name": "D06-invalid-hyperparameter",
+      "exit_code": 1,
+      "wall_seconds": 4.1,
+      "metrics": {},
+      "notices": []
+    },
+    "D07-saturated-cutoff": {
+      "name": "D07-saturated-cutoff",
+      "exit_code": 0,
+      "wall_seconds": 41.3,
+      "metrics": {
+        "ItemKNN/HitRate@100": 1.0,
+        "ItemKNN/Precision@100": 0.10633085668087006,
+        "ItemKNN/Recall@100": 0.9835567474365234,
+        "ItemKNN/nDCG@100": 0.6334865689277649
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ]
+    },
+    "D08-impossible-split": {
+      "name": "D08-impossible-split",
+      "exit_code": 1,
+      "wall_seconds": 4.3,
+      "metrics": {},
+      "notices": []
+    },
+    "D09a-no-timestamp-column-label-declared": {
+      "name": "D09a-no-timestamp-column-label-declared",
+      "exit_code": 0,
+      "wall_seconds": 36.8,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.9946977496147156,
+        "ItemKNN/Precision@10": 0.4668080806732178,
+        "ItemKNN/Recall@10": 0.5700637698173523,
+        "ItemKNN/nDCG@10": 0.5867772102355957,
+        "ItemKNN/HitRate@20": 0.998939573764801,
+        "ItemKNN/Precision@20": 0.35524922609329224,
+        "ItemKNN/Recall@20": 0.7710242867469788,
+        "ItemKNN/nDCG@20": 0.6478433012962341,
+        "ItemKNN/HitRate@50": 1.0,
+        "ItemKNN/Precision@50": 0.19794271886348724,
+        "ItemKNN/Recall@50": 0.9395289421081543,
+        "ItemKNN/nDCG@50": 0.7000810503959656
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 20 transactions."
+      ]
+    },
+    "D09b-no-timestamp-column-no-label": {
+      "name": "D09b-no-timestamp-column-no-label",
+      "exit_code": 0,
+      "wall_seconds": 42.7,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.9946977496147156,
+        "ItemKNN/Precision@10": 0.4668080806732178,
+        "ItemKNN/Recall@10": 0.5700637698173523,
+        "ItemKNN/nDCG@10": 0.5867772102355957,
+        "ItemKNN/HitRate@20": 0.998939573764801,
+        "ItemKNN/Precision@20": 0.35524922609329224,
+        "ItemKNN/Recall@20": 0.7710242867469788,
+        "ItemKNN/nDCG@20": 0.6478433012962341,
+        "ItemKNN/HitRate@50": 1.0,
+        "ItemKNN/Precision@50": 0.19794271886348724,
+        "ItemKNN/Recall@50": 0.9395289421081543,
+        "ItemKNN/nDCG@50": 0.7000810503959656
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 20 transactions."
+      ]
+    },
+    "D10-item-cold-start-pure-CF": {
+      "name": "D10-item-cold-start-pure-CF",
+      "exit_code": 0,
+      "wall_seconds": 41.5,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.0,
+        "ItemKNN/Precision@10": 0.0,
+        "ItemKNN/Recall@10": 0.0,
+        "ItemKNN/nDCG@10": 0.0,
+        "ItemKNN/HitRate@20": 0.008592911064624786,
+        "ItemKNN/Precision@20": 0.00042964558815583587,
+        "ItemKNN/Recall@20": 0.0029896169435232878,
+        "ItemKNN/nDCG@20": 0.0010779998265206814,
+        "ItemKNN/HitRate@50": 0.45757248997688293,
+        "ItemKNN/Precision@50": 0.015531685203313828,
+        "ItemKNN/Recall@50": 0.15600287914276123,
+        "ItemKNN/nDCG@50": 0.0414004884660244
+      },
+      "notices": [
+        "\ud83d\udce2 Cold-start protocol: kept 168 'item_id' values that the split held out of training entirely. They carry no interaction, so only a model that scores from attributes can reach them."
+      ]
+    },
+    "D11-rmse-on-implicit": {
+      "name": "D11-rmse-on-implicit",
+      "exit_code": 0,
+      "wall_seconds": 40.2,
+      "metrics": {
+        "ItemKNN/RMSE@10": 9.918425559997559,
+        "ItemKNN/RMSE@20": 9.918425559997559,
+        "ItemKNN/RMSE@50": 9.918425559997559
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ]
+    },
+    "D12a-duplicate-model-yaml-key": {
+      "name": "D12a-duplicate-model-yaml-key",
+      "exit_code": 0,
+      "wall_seconds": 36.9,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.9798515439033508,
+        "ItemKNN/Precision@10": 0.38759279251098633,
+        "ItemKNN/Recall@10": 0.4986730217933655,
+        "ItemKNN/nDCG@10": 0.4805321991443634,
+        "ItemKNN/HitRate@20": 0.9968186616897583,
+        "ItemKNN/Precision@20": 0.2995227873325348,
+        "ItemKNN/Recall@20": 0.6781495213508606,
+        "ItemKNN/nDCG@20": 0.54294753074646,
+        "ItemKNN/HitRate@50": 1.0,
+        "ItemKNN/Precision@50": 0.1744856834411621,
+        "ItemKNN/Recall@50": 0.8521682024002075,
+        "ItemKNN/nDCG@50": 0.6012497544288635
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ]
+    },
+    "D12b-duplicate-model-different-case": {
+      "name": "D12b-duplicate-model-different-case",
+      "exit_code": 0,
+      "wall_seconds": 66.8,
+      "metrics": {
+        "ITEMKNN/HitRate@10": 0.9798515439033508,
+        "ITEMKNN/Precision@10": 0.38759279251098633,
+        "ITEMKNN/Recall@10": 0.4986730217933655,
+        "ITEMKNN/nDCG@10": 0.4805321991443634,
+        "ITEMKNN/HitRate@20": 0.9968186616897583,
+        "ITEMKNN/Precision@20": 0.2995227873325348,
+        "ITEMKNN/Recall@20": 0.6781495213508606,
+        "ITEMKNN/nDCG@20": 0.54294753074646,
+        "ITEMKNN/HitRate@50": 1.0,
+        "ITEMKNN/Precision@50": 0.1744856834411621,
+        "ITEMKNN/Recall@50": 0.8521682024002075,
+        "ITEMKNN/nDCG@50": 0.6012497544288635,
+        "ItemKNN/HitRate@10": 0.9734888672828674,
+        "ItemKNN/Precision@10": 0.3733828067779541,
+        "ItemKNN/Recall@10": 0.4790057241916656,
+        "ItemKNN/nDCG@10": 0.4637518525123596,
+        "ItemKNN/HitRate@20": 0.9978790879249572,
+        "ItemKNN/Precision@20": 0.2988334894180298,
+        "ItemKNN/Recall@20": 0.6858885288238525,
+        "ItemKNN/nDCG@20": 0.5389856100082397,
+        "ItemKNN/HitRate@50": 1.0,
+        "ItemKNN/Precision@50": 0.1817179024219513,
+        "ItemKNN/Recall@50": 0.8903617858886719,
+        "ItemKNN/nDCG@50": 0.6083621382713318
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ]
+    },
+    "D15-one-model-with-significance-test": {
+      "name": "D15-one-model-with-significance-test",
+      "exit_code": 0,
+      "wall_seconds": 48.0,
+      "metrics": {
+        "EASE/HitRate@10": 0.7486744523048401,
+        "EASE/ItemCoverage@10": 486.0,
+        "EASE/Recall@10": 0.12528696656227112,
+        "EASE/nDCG@10": 0.20847907662391663,
+        "EASE/HitRate@20": 0.8600212335586548,
+        "EASE/ItemCoverage@20": 617.0,
+        "EASE/Recall@20": 0.20848651230335236,
+        "EASE/nDCG@20": 0.22271385788917542
+      },
+      "notices": [
+        "\ud83d\udce2 Statistical significance tests require at least two evaluated models. Skipping statistical significance computation.",
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 86 transactions."
+      ]
+    },
+    "D16-empty-metrics": {
+      "name": "D16-empty-metrics",
+      "exit_code": 0,
+      "wall_seconds": 36.7,
+      "metrics": {},
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 38 transactions."
+      ]
+    },
+    "LFM-base-random-holdout": {
+      "name": "LFM-base-random-holdout",
+      "exit_code": 0,
+      "wall_seconds": 38.6,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.9766177535057068,
+        "ItemKNN/Precision@10": 0.3553561866283417,
+        "ItemKNN/Recall@10": 0.7991911768913269,
+        "ItemKNN/nDCG@10": 0.7652671337127686,
+        "ItemKNN/HitRate@20": 0.9825992584228516,
+        "ItemKNN/Precision@20": 0.19537793099880219,
+        "ItemKNN/Recall@20": 0.8677542209625244,
+        "ItemKNN/nDCG@20": 0.794563353061676,
+        "ItemKNN/HitRate@50": 0.9896683096885681,
+        "ItemKNN/Precision@50": 0.0822838544845581,
+        "ItemKNN/Recall@50": 0.916838526725769,
+        "ItemKNN/nDCG@50": 0.8096477389335632
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 1076 transactions."
+      ]
+    },
+    "LFM-D09a-temporal-label-declared": {
+      "name": "LFM-D09a-temporal-label-declared",
+      "exit_code": 0,
+      "wall_seconds": 40.9,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.8067114353179932,
+        "ItemKNN/Precision@10": 0.1689932942390442,
+        "ItemKNN/Recall@10": 0.5698434114456177,
+        "ItemKNN/nDCG@10": 0.42505568265914917,
+        "ItemKNN/HitRate@20": 0.8624160885810852,
+        "ItemKNN/Precision@20": 0.09942953288555145,
+        "ItemKNN/Recall@20": 0.6693959832191467,
+        "ItemKNN/nDCG@20": 0.4603125751018524,
+        "ItemKNN/HitRate@50": 0.9342281818389893,
+        "ItemKNN/Precision@50": 0.04653691127896309,
+        "ItemKNN/Recall@50": 0.7953803539276123,
+        "ItemKNN/nDCG@50": 0.4930378198623657
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 5022 transactions."
+      ]
+    },
+    "LFM-D09b-temporal-no-label": {
+      "name": "LFM-D09b-temporal-no-label",
+      "exit_code": 0,
+      "wall_seconds": 41.6,
+      "metrics": {
+        "ItemKNN/HitRate@10": 0.8067114353179932,
+        "ItemKNN/Precision@10": 0.1689932942390442,
+        "ItemKNN/Recall@10": 0.5698434114456177,
+        "ItemKNN/nDCG@10": 0.42505568265914917,
+        "ItemKNN/HitRate@20": 0.8624160885810852,
+        "ItemKNN/Precision@20": 0.09942953288555145,
+        "ItemKNN/Recall@20": 0.6693959832191467,
+        "ItemKNN/nDCG@20": 0.4603125751018524,
+        "ItemKNN/HitRate@50": 0.9342281818389893,
+        "ItemKNN/Precision@50": 0.04653691127896309,
+        "ItemKNN/Recall@50": 0.7953803539276123,
+        "ItemKNN/nDCG@50": 0.4930378198623657
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 5022 transactions."
+      ]
+    },
+    "LFM-D11-rmse-on-implicit": {
+      "name": "LFM-D11-rmse-on-implicit",
+      "exit_code": 0,
+      "wall_seconds": 35.1,
+      "metrics": {
+        "ItemKNN/RMSE@10": 2.2774622440338135,
+        "ItemKNN/RMSE@20": 2.2774622440338135,
+        "ItemKNN/RMSE@50": 2.2774622440338135
+      },
+      "notices": [
+        "\ud83d\udce2 Test set was not aligned with the training set. Filtered out 1076 transactions."
+      ]
+    }
+  },
+  "documentation_configs": [
+    {
+      "config": "config/design_config.yml",
+      "writer_added": true,
+      "native": "rejected: 1 validation error for TrainConfiguration general.custom_modules Value error, Custom module path 'my_custom_model.py' is not a valid Python module. [type=value_error, input_value=['my_custom_model.py'",
+      "infra_only": [],
+      "not_expressible": []
+    },
+    {
+      "config": "config/quick_start.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "config/train_config.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [
+        "G014:warn"
+      ],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/01-from-raw-files-to-a-dataset/configs/reader-dataset.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/02-reproducible-data-filtering/configs/filtering.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/02-reproducible-data-filtering/configs/rating-then-users.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/02-reproducible-data-filtering/configs/users-then-rating.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/03-leak-free-data-splitting/configs/leave-one-out.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/03-leak-free-data-splitting/configs/validation-holdout.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/03-leak-free-data-splitting/configs/validation-kfold.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "validation_splitting different from the test split"
+      ]
+    },
+    {
+      "config": "guides/04-enriching-items-and-users/configs/clusters.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.clustering",
+        "reader.dtypes"
+      ]
+    },
+    {
+      "config": "guides/04-enriching-items-and-users/configs/models.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.clustering",
+        "reader.dtypes",
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/04-enriching-items-and-users/configs/side-keep-unseen.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/04-enriching-items-and-users/configs/side.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/07-multimodal-item-features/configs/multimodal.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.multimodal"
+      ]
+    },
+    {
+      "config": "guides/07-multimodal-item-features/configs/train.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.multimodal"
+      ]
+    },
+    {
+      "config": "guides/07-multimodal-item-features/configs/unknown-modality.yml",
+      "writer_added": false,
+      "native": "rejected: 1 validation error for TrainConfiguration Value error, The model VBPR asks for the modalities ['visual'], which 'reader.multimodal' does not configure. The configured ones are ['text']. Check the conf",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.multimodal"
+      ]
+    },
+    {
+      "config": "guides/08-seeded-data-loading/configs/loaders.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "block 'training'",
+        "evaluation.batch_size",
+        "evaluation.negative_sampling",
+        "evaluation.seed"
+      ]
+    },
+    {
+      "config": "guides/09-one-interface-every-model-family/configs/design.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/10-distributed-hyperparameter-search/configs/bad-space.yml",
+      "writer_added": false,
+      "native": "rejected: 1 validation error for TrainConfiguration Value error, models.EASE is not valid: models.EASE: For the Grid Search optimization, the field l2 must have values of the same type. Values received: ['unifo",
+      "infra_only": [],
+      "not_expressible": [
+        "hyper-parameter search space"
+      ]
+    },
+    {
+      "config": "guides/10-distributed-hyperparameter-search/configs/cross-validation.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "validation_splitting different from the test split"
+      ]
+    },
+    {
+      "config": "guides/10-distributed-hyperparameter-search/configs/sweep.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "optimization.max_concurrent_trials",
+        "optimization.precision"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space",
+        "optimization.gradient_clip",
+        "optimization.num_samples",
+        "optimization.scheduler",
+        "optimization.strategy"
+      ]
+    },
+    {
+      "config": "guides/11-resumable-measured-experiments/configs/baselines.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'run'"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space"
+      ]
+    },
+    {
+      "config": "guides/11-resumable-measured-experiments/configs/dashboards.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/11-resumable-measured-experiments/configs/estimate.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "block 'estimate'",
+        "hyper-parameter search space"
+      ]
+    },
+    {
+      "config": "guides/11-resumable-measured-experiments/configs/swarm.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'run'"
+      ],
+      "not_expressible": [
+        "evaluation.stat_significance",
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/12-cross-paradigm-benchmarking/configs/complete.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.full_evaluation_on_report",
+        "evaluation.save_per_user",
+        "evaluation.stat_significance",
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/12-cross-paradigm-benchmarking/configs/evaluation.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "reader.clustering",
+        "reader.dtypes",
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/12-cross-paradigm-benchmarking/configs/families.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [
+        "G014:warn"
+      ],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/13-cold-start-debiased-and-re-ranked-evaluation/configs/debiased.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.propensity",
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/13-cold-start-debiased-and-re-ranked-evaluation/configs/item-cold-start.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.candidates",
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/13-cold-start-debiased-and-re-ranked-evaluation/configs/rerank-mmr.yml",
+      "writer_added": true,
+      "native": "rejected: 1 validation error for TrainConfiguration rerank.name Value error, Re-ranker MMR not found in registry. Registered: []. [type=value_error, input_value='MMR', input_type=str] For further information vi",
+      "infra_only": [],
+      "not_expressible": [
+        "block 'rerank'",
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/13-cold-start-debiased-and-re-ranked-evaluation/configs/user-cold-start.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [
+        "G007:warn",
+        "G014:warn"
+      ],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/14-evaluating-models-trained-anywhere/configs/design.yml",
+      "writer_added": true,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [
+        "G014:warn"
+      ],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/14-evaluating-models-trained-anywhere/configs/train.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [],
+      "governance_accepted": true,
+      "blocked_by": [],
+      "findings": [
+        "G014:warn"
+      ],
+      "compiles": true,
+      "equivalent": true,
+      "differences": []
+    },
+    {
+      "config": "guides/15-from-prototyping-to-cluster-scaling/configs/design.yml",
+      "writer_added": true,
+      "native": "rejected: 3 validation errors for TrainConfiguration general.custom_modules Value error, Custom module path 'user_code/my_models.py' is not a valid Python module. [type=value_error, input_value=['user_code/my_m",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.complex_metrics"
+      ]
+    },
+    {
+      "config": "guides/15-from-prototyping-to-cluster-scaling/configs/ray.yml",
+      "writer_added": false,
+      "native": "rejected: 3 validation errors for TrainConfiguration general.custom_modules Value error, Custom module path 'user_code/my_models.py' is not a valid Python module. [type=value_error, input_value=['user_code/my_m",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.complex_metrics",
+        "optimization.eval_every_n"
+      ]
+    },
+    {
+      "config": "guides/15-from-prototyping-to-cluster-scaling/configs/train.yml",
+      "writer_added": false,
+      "native": "rejected: 3 validation errors for TrainConfiguration general.custom_modules Value error, Custom module path 'user_code/my_models.py' is not a valid Python module. [type=value_error, input_value=['user_code/my_m",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.complex_metrics"
+      ]
+    },
+    {
+      "config": "guides/16-extending-the-lifecycle-with-callbacks/configs/design.yml",
+      "writer_added": true,
+      "native": "rejected: 3 validation errors for TrainConfiguration general.custom_modules Value error, Custom module path 'user_code/my_metrics.py' is not a valid Python module. [type=value_error, input_value=['user_code/my_",
+      "infra_only": [],
+      "not_expressible": []
+    },
+    {
+      "config": "guides/16-extending-the-lifecycle-with-callbacks/configs/swarm.yml",
+      "writer_added": false,
+      "native": "rejected: 3 validation errors for TrainConfiguration general.custom_modules Value error, Custom module path 'user_code/my_metrics.py' is not a valid Python module. [type=value_error, input_value=['user_code/my_",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/16-extending-the-lifecycle-with-callbacks/configs/train.yml",
+      "writer_added": false,
+      "native": "rejected: 3 validation errors for TrainConfiguration general.custom_modules Value error, Custom module path 'user_code/my_metrics.py' is not a valid Python module. [type=value_error, input_value=['user_code/my_",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/17-from-offline-validation-to-verified-deployment/configs/train.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "validation_splitting different from the test split"
+      ]
+    },
+    {
+      "config": "guides/17-from-offline-validation-to-verified-deployment/configs/verify.yml",
+      "writer_added": false,
+      "native": "rejected: 1 validation error for TrainConfiguration rerank.name Value error, Re-ranker MMR not found in registry. Registered: []. [type=value_error, input_value='MMR', input_type=str] For further information vi",
+      "infra_only": [],
+      "not_expressible": [
+        "block 'rerank'",
+        "reader.side"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/bpr-asha.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space",
+        "optimization.scheduler"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/bpr-ddp.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/bpr-packed.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/bpr-single.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/bpr.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/lightgcn-ddp.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/lightgcn-packed.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/lightgcn-single.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric"
+      ]
+    },
+    {
+      "config": "guides/18-resource-aware-distributed-tuning/configs/lightgcn.yml",
+      "writer_added": false,
+      "native": "accepted",
+      "infra_only": [
+        "block 'dashboard'",
+        "optimization.cpu_per_trial",
+        "optimization.gpu_per_trial"
+      ],
+      "not_expressible": [
+        "evaluation.validation_metric",
+        "hyper-parameter search space"
+      ]
+    }
+  ],
+  "lastfm_harness": {
+    "valid random split": {
+      "accepted": true,
+      "blocked_by": [],
+      "findings": [],
+      "compiles": true
+    },
+    "D09 temporal, has_timestamp omitted": {
+      "accepted": false,
+      "blocked_by": [
+        "G006"
+      ],
+      "findings": [
+        "G006:block"
+      ]
+    },
+    "D09 temporal, has_timestamp declared true": {
+      "accepted": false,
+      "blocked_by": [
+        "G006"
+      ],
+      "findings": [
+        "G006:block"
+      ]
+    },
+    "D11 RMSE on implicit": {
+      "accepted": false,
+      "blocked_by": [
+        "G011"
+      ],
+      "findings": [
+        "G011:block"
+      ]
+    }
+  }
+}
